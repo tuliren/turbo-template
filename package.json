@@ -26,8 +26,13 @@
     ]
   },
   "resolutions": {
+    "@prisma/config/effect": "^3.22.1",
+    "@types/jsdom/parse5": "^8.1.1",
     "@xmldom/xmldom": "^0.9.12",
     "deepmerge-ts": "^8.0.2",
+    "htmlparser2/domutils": "^4.1.0",
+    "jsdom/parse5": "^8.1.1",
+    "renderkid/css-select": "^7.0.0",
     "webpack-dev-middleware": "^7.4.6",
     "zod": "^4.6.7"
   },
@@ -46,6 +51,6 @@
   },
   "packageManager": "yarn@4.9.1",
   "engines": {
-    "node": ">=20"
+    "node": ">=26"
   }
 }
