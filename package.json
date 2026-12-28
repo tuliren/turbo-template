@@ -51,6 +51,6 @@
   },
   "packageManager": "yarn@4.9.1",
   "engines": {
-    "node": ">=20"
+    "node": ">=26"
   }
 }

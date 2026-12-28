@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Repo layout
 
-Turborepo monorepo managed with Yarn 4 (Berry) workspaces. Node 20+.
+Turborepo monorepo managed with Yarn 4 (Berry) workspaces. Node 26+.
 
 - `apps/web` — Next.js 16 app with Clerk auth, Tailwind v4, Storybook, Jest unit + integration tests.
 - `apps/docs` — Nextra docs site (Next.js).
