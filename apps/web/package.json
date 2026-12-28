@@ -28,7 +28,7 @@
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "minimatch": "^11.0.8",
-    "next": "^16.4.4",
+    "next": "^16.5.3",
     "postcss": "^8.5.32",
     "pretty-ms": "^10.0.0",
     "react": "^19.3.1",
@@ -45,7 +45,7 @@
   "devDependencies": {
     "@babel/core": "^8.1.0",
     "@chromatic-com/storybook": "^5.6.0",
-    "@next/eslint-plugin-next": "^16.4.4",
+    "@next/eslint-plugin-next": "^16.5.3",
     "@repo/database": "*",
     "@repo/eslint-config": "*",
     "@repo/jest-presets": "*",
