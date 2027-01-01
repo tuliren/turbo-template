@@ -10,9 +10,9 @@
     "typecheck": "tsc --noEmit --p tsconfig.json"
   },
   "dependencies": {
-    "@tabler/icons-react": "^3.50.0",
+    "@tabler/icons-react": "^3.65.0",
     "@vercel/analytics": "^2.0.1",
-    "minimatch": "^11.0.8",
+    "minimatch": "^11.0.33",
     "next": "^16.5.3",
     "nextra": "4.6.1",
     "nextra-theme-docs": "patch:nextra-theme-docs@npm%3A4.6.1#~/.yarn/patches/nextra-theme-docs-npm-4.6.1-0b59bd8bbb.patch",
@@ -24,7 +24,7 @@
     "@repo/eslint-config": "*",
     "@repo/typescript-config": "*",
     "@types/node": "^26.6.12",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.4",
     "eslint": "^10.17.0",
     "pagefind": "^1.6.0",
     "typescript": "^6.0.3"
